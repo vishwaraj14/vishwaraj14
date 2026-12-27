@@ -1,26 +1,29 @@
-# Hi, I'm Vishwaraj 👋
+# Hey, I'm Vishwaraj 👋
 
-**Software Developer | Python & Backend Engineering**
+**Software Developer · Python · Backend Engineering**
 
-I work on backend applications and enjoy exploring new technologies, solving engineering problems and building practical software.
+I enjoy building software, solving engineering problems and exploring how technology evolves.
 
-I'm interested in software engineering, emerging technologies and the evolving world of AI.
+Interested in backend development, developer tools, Generative AI and emerging technologies.
 
-### Technologies & Tools
+### Tech Stack
 
-- **Languages:** Python, SQL, JavaScript
-- **Backend:** Django, Django REST Framework, FastAPI
-- **Databases:** PostgreSQL, MySQL, Redis
-- **Cloud:** AWS
-- **Tools & Platforms:** Git, GitHub, Linux, Docker, Jenkins, Postman
+**Languages** · Python · SQL · JavaScript
 
-### A Little More About Me
+**Backend** · Django · Django REST Framework · FastAPI
 
-- Interested in backend engineering and software development.
-- Enjoy experimenting with developer tools and emerging technologies.
-- Curious about Generative AI and AI-powered applications.
-- Always open to connecting with developers, exchanging ideas and exploring opportunities.
+**Databases** · PostgreSQL · MySQL · Redis
 
-### Connect
+**Cloud & Infrastructure** · AWS · Docker · Linux
+
+**Developer Tools** · Git · GitHub · Jenkins · Postman
+
+### A little about me
+
+- I enjoy exploring new technologies and experimenting with ideas.
+- Interested in how AI is changing the way software is developed.
+- Always happy to connect with developers, exchange ideas and explore opportunities.
+
+### Find me here
 
 [LinkedIn](https://www.linkedin.com/in/vishwarajsingh/) · [GitHub](https://github.com/vishwaraj14) · [Email](mailto:singhvishwaraj73@gmail.com)
